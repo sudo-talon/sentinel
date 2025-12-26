@@ -1,0 +1,27 @@
+node_modules/
+dist/
+.vite/
+.DS_Store
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Env files
+.env
+.env.*
+!.env.example
+
+# Editors
+.vscode/
+.idea/
+
+# Build outputs
+build/
+.next/
+.out/
+
+# Misc
+bun.lockb
